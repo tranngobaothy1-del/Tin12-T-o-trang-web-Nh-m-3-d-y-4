@@ -1,0 +1,22 @@
+body {font-family: Arial; background-color: #F5F5DC;}
+div {background-color: white; margin: 15px; padding: 15px;}
+.mucnho {font-style: italic; text-align: center; }
+.header {background-color: #b22222;}
+.menu{text-align: center; background-color:lightpink;}
+.ynghia { width: 250px; height: 170px; object-fit: cover;}
+.quayve {text-align: left;}
+.tho { text-align: center;font-style: italic;font-size: 20px;margin: 20px 0;}
+h1 {text-align: center; font-family:verdana; background-color:white;}
+h2 {color: #A04000; font-family: sans-serif;}
+p {font-size: 16px;}
+iframe{width: 560px; height: 315px;}
+a {text-decoration: none; font-weight: bold; margin: 10px; color: black;}
+a:hover {text-decoration: underline;}
+img {width: 300px; height: 200px;display: inline-block;margin: 10px;}
+table {border-collapse: collapse;}
+td {padding: 8px; text-align: center;}
+audio {margin-top: 10px}
+video {margin-top: 10px;width: 300px; height: 200px}
+form {margin-top: 10px;}
+.footer{background-color: lightcyan;display: grid;}
+input, textarea {margin-top: 5px;}
